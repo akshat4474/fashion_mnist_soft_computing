@@ -1,3 +1,4 @@
 env
 .ipynb_checkpoints
 __pycache__
+scripts/fashion_mnist_preprocessed.npz
